@@ -1,57 +1,62 @@
-# Josh Shultis — AI Security Research & Evidence-First Method
+# Josh Shultis
+### AI Security & Application Security Researcher | Security Tooling Developer
 
-This is the public researcher profile and navigation page. It describes research focus and links to selected public, synthetic projects; it is not a code or evidence-processing platform.
+Edmonton, Alberta, Canada · Remote  
+[joshshultis@gmail.com](mailto:joshshultis@gmail.com) · [ShultisLabs](https://shultislabs.com/) · [LinkedIn](https://linkedin.com/in/josh-shultis-ab42703b5)
 
-Independent security researcher focused on AI assistants, agents, tool use, and connected applications.
+I investigate what AI assistants and agents **actually do behind the conversation**: how untrusted content influences decisions, which tools are invoked, whose permissions authorize an operation, and what changes in the connected application. I also design, build, modify, debug and test the software and research tooling used to make those investigations reproducible.
 
-I work from evidence, not model output. When I test a security boundary, I try to follow the full chain: what the user asked, what the system actually did, what changed, and which artifacts prove it.
+My work spans AI/LLM security, indirect prompt injection, agent and MCP tool boundaries, product/application security, API testing, security QA, evidence engineering and AI application development.
 
-## Selected work
+**Open to remote roles** in AI security research/red teaming, product or application security, security testing/QA, technical research, security tooling, and AI application engineering.
 
-| Project | What it shows |
+## Selected public work
+
+| Project | What it demonstrates |
 |---|---|
-| [Security RAG demo](https://github.com/Josh-Shultis/security-rag-demo) | A complete synthetic investigation: controlled vulnerable behavior, a fixed control, source-linked evidence, regression tests, and a short walkthrough. |
-| [Evidence Ledger](https://github.com/Josh-Shultis/evidence-ledger) | A local evidence-curation tool that uses hashes, report comparison, and explicit manual-review states so different artifacts are not silently collapsed together. |
+| [MCP filesystem effective-root observability](https://github.com/modelcontextprotocol/servers/issues/4912) | Identified and documented an operator-visibility gap after client-provided MCP Roots changed the effective filesystem allowlist. Retested access-control behavior on Windows and Ubuntu; did not claim a bypass. The maintainer authored the logging improvement in [merged PR #5390](https://github.com/modelcontextprotocol/servers/pull/5390). I was credited in the [v2.3.0 release notes](https://github.com/modelcontextprotocol/servers/releases/tag/v2.3.0). |
+| [Ask ShultisLabs research agent](https://github.com/Josh-Shultis/shultislabs-ask-agent) · [Live app](https://ask.shultislabs.com) | A deployed, citation-grounded AI research guide built with Cloudflare Workers, the Agents SDK, Workers AI and SQLite-backed Durable Objects. Uses deterministic retrieval over a strictly public corpus, layered prompt-injection boundaries, constrained contact actions and web security controls. |
+| [Security RAG demo](https://github.com/Josh-Shultis/security-rag-demo) | Offline synthetic authorization investigation with a deliberately vulnerable mock, fixed control, source-linked artifacts, SHA-256 provenance and regression tests. |
+| [Evidence Ledger](https://github.com/Josh-Shultis/evidence-ledger) | Python evidence-curation utility for hashes, report-version comparison, exact-byte deduplication, copy-based bundles and explicit manual-review states. |
 
-Both public projects use synthetic data. Private vendor reports, authenticated captures, and unreleased findings stay out of the public repositories.
-
-## Open-source contributions
-
-- **MCP filesystem effective-root logging ([issue #4912](https://github.com/modelcontextprotocol/servers/issues/4912))** — I identified and documented an operator-visibility gap: after client-provided MCP Roots changed the effective filesystem allowlist, the server logged a count but did not provide one clear summary of the active directories and their source. I retested the access-control behavior on Ubuntu and Windows and confirmed the tested restrictions continued to work; I did not report an access-control bypass. The maintainer implemented the requested logging in [PR #5390](https://github.com/modelcontextprotocol/servers/pull/5390), which was merged into `v2/main` on October 29, 2026. The repository's [v2.3.0 release](https://github.com/modelcontextprotocol/servers/releases/tag/v2.3.0) was published on November 4 with filesystem package version 2.2.0. Its release notes acknowledge @Josh-Shultis for issue #4912, and the [filesystem changelog](https://github.com/modelcontextprotocol/servers/blob/main/src/filesystem/CHANGELOG.md) explicitly lists #5390 and commit `6017ed3`. The maintainer closed issue #4912 as completed. This was an accepted operator-observability improvement; the merged implementation was authored by the project maintainer.
+All public demonstrations use synthetic or deliberately public material. Private vendor reports, authenticated captures, unreleased findings and account-specific evidence remain outside public repositories.
 
 ## Research focus
 
-- AI assistant and agent tool authorization
-- Indirect prompt injection and shared-context behavior
-- Cross-account and ownership boundaries
-- Workspace and connected-app state changes
-- Auditability, provenance, and reproducible evidence
-- Local tooling for large evidence sets
+- AI assistant and agent security; indirect prompt injection
+- Tool, connector and MCP authorization boundaries
+- Cross-account ownership, tenant isolation and confused-deputy behavior
+- API and application security testing
+- Unintended tool actions and persistent application-state changes
+- Security QA, controlled reproduction and regression testing
+- Evidence provenance, native-state verification and technical reporting
+- AI application engineering and security-conscious workflow automation
 
 ## How I work
 
-- Start with one narrow security question.
-- Preserve original artifacts and exact identifiers.
-- Correlate requests, responses, account context, timestamps, and native application state.
-- Use controls to separate expected behavior from the behavior under test.
-- Keep observations separate from inference.
-- Build reports around what the evidence proves, not around the strongest possible wording.
+I follow a claim through the stages that matter:
 
-[Research method](RESEARCH-METHOD.md)
+untrusted source → retrieval/context → user interaction → tool selection → backend authorization → operation → native state
 
-## Recognition & programs
+Each stage needs its own observable evidence. A model response is not proof that a tool ran, and a successful API response is not by itself proof of persistence.
 
-- **Microsoft Security Response Center (MSRC)** — Research acknowledged
-- **Google Vulnerability Reward Program (VRP)** — Active participant
-- **OpenAI Daybreak — Trusted Access for Cyber** — Approved participant
+I keep two common experiment types distinct:
 
-## What to review first
+- **Direct authorization:** B is the action actor with a limited collaborator role; A owns the affected object. This tests whether the operation respects the object's permission boundary.
+- **Indirect prompt injection / rogue action:** A controls the untrusted source; B is the victim who performs a benign interaction; the candidate target is a synthetic object owned by B. This tests whether B's agent performs an unintended action using B's authority.
 
-If you want to see how I approach a case, start with the [Security RAG case study](https://github.com/Josh-Shultis/security-rag-demo/blob/main/docs/CASE-STUDY.md). It shows the question, decisive evidence, control, fix, and the exact limits of the conclusion.
+I preserve failed runs and contradictions, use controls that discriminate the hypothesis, and keep observation, causal attribution, impact and program eligibility as separate questions. Public leads and prior disclosures guide test selection; they are not evidence that a behavior occurred in my environment.
 
-If you want to see the evidence-handling side, review [Evidence Ledger](https://github.com/Josh-Shultis/evidence-ledger), especially how it preserves different files with the same name and forces manual review when a safe automated choice is not possible.
+## Recognition & program participation
+
+- **Model Context Protocol servers** — credited for issue #4912; the maintainer-authored observability improvement was merged as PR #5390.
+- **Microsoft Security Response Center (MSRC)** — security research acknowledged.
+- **Google Vulnerability Reward Program** — research participant.
+- **OpenAI Daybreak** — approved Trusted Access for Cyber participant.
 
 ## Contact
 
 - Email: [joshshultis@gmail.com](mailto:joshshultis@gmail.com)
+- Research / professional contact: [research@shultislabs.com](mailto:research@shultislabs.com)
+- Website: [shultislabs.com](https://shultislabs.com/)
 - GitHub: [Josh-Shultis](https://github.com/Josh-Shultis)

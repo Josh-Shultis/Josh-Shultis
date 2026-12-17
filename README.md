@@ -9,9 +9,11 @@ Independent researcher in Edmonton, Alberta. I focus on web and API security, ag
 ## Selected work
 
 ### MCP Filesystem: making the effective allowlist visible
-I reported a gap in how operators could see which directories the server was actually using. The restrictions held in my tests. The maintainers implemented the logging improvement, and the release notes credit my report. This was an observability improvement, not an access-control bypass.
+I reported that operators could not see the effective directory allowlist and verified the expected access decisions in baseline tests on Windows and Ubuntu. The maintainers shipped the logging improvement and credited my report in the release notes.
 
 [My report #4912](https://github.com/modelcontextprotocol/servers/issues/4912) · [Maintainer PR #5390](https://github.com/modelcontextprotocol/servers/pull/5390) · [v2.3.0 release credit](https://github.com/modelcontextprotocol/servers/releases/tag/v2.3.0)
+
+Separately, I documented Windows filesystem access-boundary behavior before the November 2026 upstream read-hardening release. That was independent research, separate from the credited logging contribution.
 
 ### Evidence Ledger
 I built a local Python tool for comparing report versions, identifying byte-identical evidence with SHA-256, and assembling review copies without altering originals. It flags ambiguous cases for human review. The public example uses synthetic data.

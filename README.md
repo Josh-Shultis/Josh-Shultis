@@ -18,6 +18,9 @@ Separately, I documented Windows filesystem access-boundary behavior before the 
 ### Microsoft Security Response Center · July 15, 2026
 After investigating my independent report, MSRC offered a Special Mentions listing to recognize my contribution. MSRC classified the report as a duplicate.
 
+### Google AI Vulnerability Reward Program · June 9, 2026
+Google acknowledged that the Gemini Gems validation discrepancies and downstream tool effects I reported were known issues its product and safety teams were working on.
+
 ### Evidence Ledger
 I built a local Python tool for comparing report versions, identifying byte-identical evidence with SHA-256, and assembling review copies without altering originals. It flags ambiguous cases for human review. The public example uses synthetic data.
 

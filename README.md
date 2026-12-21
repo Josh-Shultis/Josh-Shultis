@@ -15,6 +15,9 @@ I reported that operators could not see the effective directory allowlist and ve
 
 Separately, I documented Windows filesystem access-boundary behavior before the November 2026 upstream read-hardening release. That was independent research, separate from the credited logging contribution.
 
+### Microsoft Security Response Center · July 15, 2026
+After investigating my independent report, MSRC offered a Special Mentions listing to recognize my contribution. MSRC classified the report as a duplicate.
+
 ### Evidence Ledger
 I built a local Python tool for comparing report versions, identifying byte-identical evidence with SHA-256, and assembling review copies without altering originals. It flags ambiguous cases for human review. The public example uses synthetic data.
 

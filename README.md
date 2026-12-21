@@ -1,8 +1,8 @@
-# Josh Shultis | AI & Application Security Research
+# Josh Shultis | AI & Application Security Researcher
 
 I test what AI agents can access, what they can change, and how to prove what happened.
 
-Independent researcher in Edmonton, Alberta. I focus on web and API security, agent tool authorization, and the trust boundaries between AI systems and connected applications.
+I run ShultisLabs, an independent research portfolio in Edmonton, Alberta. My work focuses on AI agent security, indirect prompt injection, Model Context Protocol (MCP), and API authorization. I develop controlled evaluations informed by backend HTTP observations, then check tool results against audit records and the application’s own state.
 
 [ShultisLabs](https://shultislabs.com) · [Contact](mailto:joshshultis@gmail.com)
 
@@ -27,6 +27,6 @@ An offline, synthetic demo showing how to connect an authorization decision to t
 
 ## How I work
 
-I distinguish a user request, a tool attempt, a backend result, and a change confirmed in the application. I preserve originals, record what the evidence does not establish, and keep unpublished findings and private captures out of the portfolio.
+I distinguish what the user requested, what the tool returned, and what actually changed. For state-changing actions, I verify persistence separately from authorization. I preserve originals, record what the evidence does not establish, and keep unpublished findings and private captures out of the portfolio.
 
 Open to AI security, application security, product security, and security research roles.

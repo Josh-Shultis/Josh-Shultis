@@ -25,6 +25,11 @@ An offline, synthetic demo showing how to connect an authorization decision to t
 
 [View the demo](https://github.com/Josh-Shultis/security-rag-demo)
 
+### Ask ShultisLabs
+A Cloudflare Workers project that answers questions from a public-only research collection. The design separates cited retrieval from contact submission and excludes private notes, unpublished findings, and lab content from the searchable collection.
+
+[Source and design notes](https://github.com/Josh-Shultis/shultislabs-ask-agent)
+
 ## How I work
 
 I distinguish what the user requested, what the tool returned, and what actually changed. For state-changing actions, I verify persistence separately from authorization. I preserve originals, record what the evidence does not establish, and keep unpublished findings and private captures out of the portfolio.

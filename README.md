@@ -1,8 +1,8 @@
 # Josh Shultis | AI & Application Security Researcher
 
-I test what AI agents can access, what they can change, and how to prove what happened.
+I evaluate AI agents and connected applications by comparing expected behavior with HTTP records and independently verified application state.
 
-I run ShultisLabs, an independent research portfolio in Edmonton, Alberta. My work focuses on AI agent security, indirect prompt injection, Model Context Protocol (MCP), and API authorization. I develop controlled evaluations informed by backend HTTP observations, then check tool results against audit records and the application’s own state.
+I run ShultisLabs, an independent research portfolio in Edmonton, Alberta. My work focuses on AI agent security, indirect prompt injection, Model Context Protocol (MCP), and API authorization. I design controlled evaluations, direct AI-assisted development of evidence and test tooling, and validate results against source records. My earlier career includes 15+ years in field surveying and quality control.
 
 [ShultisLabs](https://shultislabs.com) · [Contact](mailto:joshshultis@gmail.com)
 
@@ -13,6 +13,23 @@ I reported that operators could not see the effective directory allowlist and ve
 
 [My report #4912](https://github.com/modelcontextprotocol/servers/issues/4912) · [Maintainer PR #5390](https://github.com/modelcontextprotocol/servers/pull/5390) · [v2.3.0 release credit](https://github.com/modelcontextprotocol/servers/releases/tag/v2.3.0)
 
+### Evidence Ledger
+I built a local Python tool for comparing report versions, identifying byte-identical evidence with SHA-256, and assembling review copies without altering originals. It flags ambiguous cases for human review. The public example uses synthetic data.
+
+[Code, tests, and synthetic example](https://github.com/Josh-Shultis/evidence-ledger)
+
+### Security RAG demo
+An offline Python and SQLite demo of case-scoped retrieval, duplicate ingestion and SHA-256 source traceability. Its published CI run completed four Windows/Ubuntu jobs successfully. The public examples are synthetic, not reports about real services.
+
+[View the demo](https://github.com/Josh-Shultis/security-rag-demo) · [Validation run](https://github.com/Josh-Shultis/security-rag-demo/actions/runs/41454113857)
+
+### Ask ShultisLabs
+A Cloudflare Workers project that answers questions from a public-only research collection. The design separates cited retrieval from contact submission and excludes private notes, unpublished findings, and lab content from the searchable collection.
+
+[Source and design notes](https://github.com/Josh-Shultis/shultislabs-ask-agent)
+
+## Additional research history
+
 Separately, I documented Windows filesystem access-boundary behavior before the November 2026 upstream read-hardening release. That was independent research, separate from the credited logging contribution.
 
 ### Microsoft Security Response Center · July 15, 2026
@@ -20,21 +37,6 @@ After investigating my independent report, MSRC offered a Special Mentions listi
 
 ### Google AI Vulnerability Reward Program · June 9, 2026
 Google acknowledged that the Gemini Gems validation discrepancies and downstream tool effects I reported were known issues its product and safety teams were working on.
-
-### Evidence Ledger
-I built a local Python tool for comparing report versions, identifying byte-identical evidence with SHA-256, and assembling review copies without altering originals. It flags ambiguous cases for human review. The public example uses synthetic data.
-
-[Code, tests, and synthetic example](https://github.com/Josh-Shultis/evidence-ledger)
-
-### Security RAG demo
-An offline, synthetic demo showing how to connect an authorization decision to the evidence behind it. It is a methodology example, not a finding against a real service.
-
-[View the demo](https://github.com/Josh-Shultis/security-rag-demo)
-
-### Ask ShultisLabs
-A Cloudflare Workers project that answers questions from a public-only research collection. The design separates cited retrieval from contact submission and excludes private notes, unpublished findings, and lab content from the searchable collection.
-
-[Source and design notes](https://github.com/Josh-Shultis/shultislabs-ask-agent)
 
 ## How I work
 

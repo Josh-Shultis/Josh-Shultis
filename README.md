@@ -4,7 +4,7 @@ I evaluate AI agents and connected applications by comparing expected behavior w
 
 I run ShultisLabs, an independent research portfolio in Edmonton, Alberta. My work focuses on AI agent security, indirect prompt injection, Model Context Protocol (MCP), and API authorization. I design controlled evaluations, direct AI-assisted development of evidence and test tooling, and validate results against source records. My earlier career includes 15+ years in field surveying and quality control.
 
-[ShultisLabs](https://shultislabs.com) · [Contact](mailto:joshshultis@gmail.com)
+[ShultisLabs](https://shultislabs.com) · [LinkedIn](https://www.linkedin.com/in/josh-shultis-ab42703b5) · [Contact](mailto:joshshultis@gmail.com)
 
 ## Selected work
 
@@ -33,13 +33,13 @@ A Cloudflare Workers project that answers questions from a public-only research 
 Separately, I documented Windows filesystem access-boundary behavior before the November 2026 upstream read-hardening release. That was independent research, separate from the credited logging contribution.
 
 ### Microsoft Security Response Center · July 15, 2026
-After investigating my independent report, MSRC offered a Special Mentions listing to recognize my contribution. MSRC classified the report as a duplicate.
+After investigating my independent report, MSRC offered a Special Mentions listing to recognize my contribution. MSRC classified the report as a duplicate. Listing not verified; acknowledgment available on request.
 
 ### Google AI Vulnerability Reward Program · June 9, 2026
-Google acknowledged that the Gemini Gems validation discrepancies and downstream tool effects I reported were known issues its product and safety teams were working on.
+Google acknowledged that the Gemini Gems validation discrepancies and downstream tool effects I reported were known issues its product and safety teams were working on. Acknowledgment available on request.
 
 ## How I work
 
 I distinguish what the user requested, what the tool returned, and what actually changed. For state-changing actions, I verify persistence separately from authorization. I preserve originals, record what the evidence does not establish, and keep unpublished findings and private captures out of the portfolio.
 
-Open to AI security, application security, product security, and security research roles.
+Available for work — Dec 27, 2026. Open to AI security, application security, product security, and security research roles.

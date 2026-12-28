@@ -4,7 +4,7 @@ I evaluate AI agents and connected applications by comparing expected behavior w
 
 I run ShultisLabs, an independent research portfolio in Edmonton, Alberta. My work focuses on AI agent security, indirect prompt injection, Model Context Protocol (MCP), and API authorization. I design controlled evaluations, direct AI-assisted development of evidence and test tooling, and validate results against source records. My earlier career includes 15+ years in field surveying and quality control.
 
-[ShultisLabs](https://shultislabs.com) · [LinkedIn](https://www.linkedin.com/in/joshshultis) · [Contact](mailto:joshshultis@gmail.com)
+[ShultisLabs](https://shultislabs.com) · [LinkedIn](https://www.linkedin.com/in/josh-shultis) · [Contact](mailto:joshshultis@gmail.com)
 
 ## Selected work
 
